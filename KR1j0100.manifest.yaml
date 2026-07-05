@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1j0100_001.yaml, hash: 'sha256:0fb1176642847640f44992e14e0321d2fe010b8db4fd5b4947d5e7700f830370'}
+  - {seq: 1, filename: KR1j0100_001.yaml, hash: 'sha256:ec0073c15f2618acac3e85ed7b5c016d710d91857e23387e64af05fb9e5dd5b5'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1j0100_001.markers.yaml, hash: 'sha256:c78b500ea20fc604e9a739741a3799470b8d7c830b2d41cfe9cfe987a0213de1'}
+  - {seq: 1, role: markers, filename: assets/KR1j0100_001.markers.yaml, hash: 'sha256:e22e852eae896f8b590e4d2dad28a8d7b0773f411155d82f5bb4784987bc6d5d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 廣蒼
   type: section
   level: 1
-hash: sha256:ce08ff93bc17e9084d7d1126052ff96f63a00e65bc8f3ea29228d26931d586d4
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:5e87c93d66e5aca946752fd0d833ebb3b607ec384204d9265c36914cf75f56b5
